@@ -26,15 +26,15 @@ The first version of this application will allow a tutor to enter a single mark 
 
 ### Example Screen Shots (36 Marks)
 *Screen shots to be inserted by the student, should include examples of each of the features and the student's name*
-
+<img src = "https://github.com/EvanCastro/ConsoleApp15/blob/master/ConsoleAppProject/App03/APP03testing.JPG" width="600"/>
 
 ### Results of Unit Testing (44 Marks)
 *Unit testing screen shot to be inserted by the student*
-<img src = "https://github.com/EvanCastro/ConsoleApp15/blob/master/ConsoleAppProject/App03/APP03testing.JPG" width="600"/>
+
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Improvement: Allows the user to select a specific student.
+2. Improvement: Could allow the user to pick specific stats to display
+3. Improvement: Could allow the user to add more students
+4. limitation: Only 10 students are allowed to be marked.
+5. Improvement: Could allow the user to go back to the main menu.
