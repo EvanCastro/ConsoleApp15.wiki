@@ -11,9 +11,9 @@ The Application does:
 
 ## Design: UML Activity Diagram
 ### Stage 1
-
+![Activity Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/AD_MilesToFeet.jpg)
 ### Stage 3
-
+![Activity Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01_ActivityDiagram.jpg)
 ## Design: UML Class Diagram (10 Marks)
 <img src ="https://github.com/EvanCastro/ConsoleApp15/blob/master/ConsoleAppProject/App01/APP1.JPG"/>
 
