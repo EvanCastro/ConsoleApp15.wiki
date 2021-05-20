@@ -19,14 +19,18 @@ The first version of this application will allow a tutor to enter a single mark 
 ## Design
 ### UML: Use Case Diagram (12 Marks)
 *to be inserted by the student*
+
 ### UML: Class Diagram (16 Marks)
 <img src = "https://github.com/EvanCastro/ConsoleApp15/blob/master/ConsoleAppProject/Diagrams/StudentGrades.cd" width="300"/>
 ## Testing
+
 ### Example Screen Shots (36 Marks)
 *Screen shots to be inserted by the student, should include examples of each of the features and the student's name*
 <img src = "https://github.com/EvanCastro/ConsoleApp15/blob/master/ConsoleAppProject/App03/APP3Classdiagram.jpg" width="300"/>
+
 ### Results of Unit Testing (44 Marks)
 *Unit testing screen shot to be inserted by the student*
+
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement, Extension or limitation
