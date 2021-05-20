@@ -30,18 +30,18 @@ The Application does:
 ## Valid Data
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Miles to Feet | miles = 1.0 | 5280 | 5280 | ok |
-| 02 | Miles to Feet | miles = 2.0 | 10560 | 10560 | ok |
-| 03 | Feet to Miles | feet = 5280 | 1.0 | 1.0 | ok |
-| 04 | Feet to Miles | feet = 10560 | 2.0 | 2.0 | ok |
-| 05 | Miles to Metres | miles = 1.0 | 1609.34 | 1609.34 | ok |
+| 01 | Miles to Feet | miles = 1.0 | 5280 | 5280 | Done |
+| 02 | Miles to Feet | miles = 2.0 | 10560 | 10560 | Done |
+| 03 | Feet to Miles | feet = 5280 | 1.0 | 1.0 | Done|
+| 04 | Feet to Miles | feet = 10560 | 2.0 | 2.0 | Done |
+| 05 | Miles to Metres | miles = 1.0 | 1609.34 | 1609.34 | Done |
 | 06 | Miles to Metres | miles = 1.0 | 3218.69 | 1609.34 | Calculated correctly, expected result incorrect |
 | 07 | Metres to Miles | metres = 1609.34 | 1.0 | 1.0 | ok |
 | 08 | Miles to Metres | metres = 3218.69 | 2.0 | 75179966.5646 | Converting miles > metres NOT metres > miles. The result of converting 3218.69 MILES is correct |
-| 09 | Metres to Feet | metres = 1.0 | 3.28084 | 3.28084 | ok |
-| 10 | Metres to Feet | metres = 2.0 | 6.56168 | 6.56168 | ok |
-| 11 | Feet to Metres | feet = 3.28084 | 1.0 | 1.0 | ok |
-| 12 | Feet to Metres | feet = 6.56168 | 2.0 | 2.0 | ok |
+| 09 | Metres to Feet | metres = 1.0 | 3.28084 | 3.28084 | Done |
+| 10 | Metres to Feet | metres = 2.0 | 6.56168 | 6.56168 | Done |
+| 11 | Feet to Metres | feet = 3.28084 | 1.0 | 1.0 | Done |
+| 12 | Feet to Metres | feet = 6.56168 | 2.0 | 2.0 | Done |
 
 ## Invalid Data
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
