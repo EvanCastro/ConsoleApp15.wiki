@@ -51,9 +51,8 @@ The Application does:
 | 03 | Invalid number | choice = "miles" | Error Message | Error Message | Error Message: "INVALID NUMBER" |
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Extension: Asking the user if they would like to repeat the calculation and successfully re-running
-2. Extension: Validation on the yes or no question if the user puts "43hffd" (anything that is not: yes, no, YES, NO, y/n, or a mix of upper and lower case) then error message: "Error: invalid input".
+1. Extension: Prompts the user if they would like to execute another calculation
+2. Extension: Validates the "yes or no" answer at the end of each calculation. If user entered "pajsdop" an "Error" message will appear.
 3. Improvement: Formatting the yes or no (Repeat Calculation) Question correctly
-4. Improvement: No Web User Interface
-5. Improvement: Does not ask the user if they are sure they want to convert e.g "Feet > Feet". This would be redundant and therefore good to check.
-6. Limitation: Can't convert "Feet > Feet", "Miles > Miles", "Metres > Metres"
+4. Improvement: Would be even better if there was a web interface.
+6. Limitation: Unable to convert the same unit eg. "Miles to Miles".
