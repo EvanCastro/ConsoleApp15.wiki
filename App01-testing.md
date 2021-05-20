@@ -36,7 +36,7 @@ The Application does:
 | 04 | Feet to Miles | feet = 10560 | 2.0 | 2.0 | Done |
 | 05 | Miles to Metres | miles = 1.0 | 1609.34 | 1609.34 | Done |
 | 06 | Miles to Metres | miles = 1.0 | 3218.69 | 1609.34 | Calculated correctly, expected result incorrect |
-| 07 | Metres to Miles | metres = 1609.34 | 1.0 | 1.0 | ok |
+| 07 | Metres to Miles | metres = 1609.34 | 1.0 | 1.0 | Done |
 | 08 | Miles to Metres | metres = 3218.69 | 2.0 | 75179966.5646 | Converting miles > metres NOT metres > miles. The result of converting 3218.69 MILES is correct |
 | 09 | Metres to Feet | metres = 1.0 | 3.28084 | 3.28084 | Done |
 | 10 | Metres to Feet | metres = 2.0 | 6.56168 | 6.56168 | Done |
