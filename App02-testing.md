@@ -39,7 +39,7 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
    
     
 ### BMI Chart Used for Unit Testing
-
+<img src= "https://github.com/EvanCastro/ConsoleApp15/blob/master/ConsoleAppProject/App02/BMI%20CHART.jpg?raw=true"/>
 
 ### Unit Testing (48 Marks)
 
