@@ -15,7 +15,7 @@ The Application does:
 ### Stage 3
 
 ## Design: UML Class Diagram (10 Marks)
-https://github.com/EvanCastro/ConsoleApp15/blob/master/ConsoleAppProject/App01/APP1.JPG
+https://github.com/EvanCastro/ConsoleApp15/blob/master/ConsoleAppProject/App01/APP1.JPG?raw=true
 
 ## Console Testing: Screen Shots (16 Marks)
 
