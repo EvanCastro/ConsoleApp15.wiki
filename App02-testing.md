@@ -33,7 +33,7 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 <img src="https://github.com/EvanCastro/ConsoleApp15/blob/master/ConsoleAppProject/App02/APP2.JPG"/>
 
 ### Console Screen Shot (12 Marks)
-
+<img src="https://github.com/EvanCastro/ConsoleApp15/blob/master/ConsoleAppProject/App02/APP2Testing.JPG?raw=true/>
 
 ### Web Screen Shots (12 Marks)
    
