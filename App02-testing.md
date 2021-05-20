@@ -43,7 +43,7 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 
 ### Unit Testing (48 Marks)
 
-<img src="
+
 
 ## Invalid Data
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
