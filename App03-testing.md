@@ -9,10 +9,6 @@ The first version of this application will allow a tutor to enter a single mark 
 4. Calculate and display a grade profile (the percentage of students obtaining each grade)     
 5. A Mobile phone version of the App which can save, open and edit the student and their marks
 
-[This is a key tutorial illustrating how to create an SQL Database from C# classes based on Contoso University](https://docs.microsoft.com/en-gb/aspnet/core/data/ef-mvc/intro?view=aspnetcore-5.0)     
-
- 
-
 | Mark Range | Grade | Classification |
 | :----: | :----: | ---- |
 | 70-100 | A | First Class |
@@ -24,12 +20,11 @@ The first version of this application will allow a tutor to enter a single mark 
 ### UML: Use Case Diagram (12 Marks)
 *to be inserted by the student*
 ### UML: Class Diagram (16 Marks)
-<img src = "https://github.com/EvanCastro/ConsoleApp15/blob/master/ConsoleAppProject/Diagrams/StudentGrades.cd"/>
-*to be inserted by the student*
+<img src = "https://github.com/EvanCastro/ConsoleApp15/blob/master/ConsoleAppProject/Diagrams/StudentGrades.cd"width="300"/>
 ## Testing
 ### Example Screen Shots (36 Marks)
 *Screen shots to be inserted by the student, should include examples of each of the features and the student's name*
-<img src = "https://github.com/EvanCastro/ConsoleApp15/blob/master/ConsoleAppProject/App03/APP3Classdiagram.jpg"/>
+<img src = "https://github.com/EvanCastro/ConsoleApp15/blob/master/ConsoleAppProject/App03/APP3Classdiagram.jpg"width="300"/>
 ### Results of Unit Testing (44 Marks)
 *Unit testing screen shot to be inserted by the student*
 ## Evaluation (20 Marks)
