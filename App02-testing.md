@@ -55,7 +55,7 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Extension: Asks the user if they would like to run BMI calculator again
-2. Extension: Customised Colour Lines (used for BAME message), setup in Console Helper
+2. Extension: Customized the font colour of the BAME message.
 3. Improvement: Allows the user to input decimals.
 4. Improvement: Could provide the user an option to go back to the main menu
-5. Limitation: Limited standardisation for BMI leading to difficulty for unit testing, especially for classification "Obese III"
+5. Limitation: Limited standardization for BMI leading to difficulty for unit testing, especially for classification "Obese III"
