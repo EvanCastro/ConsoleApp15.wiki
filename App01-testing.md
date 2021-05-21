@@ -21,7 +21,7 @@ The Application does:
 <img src ="https://github.com/EvanCastro/ConsoleApp15/blob/master/ConsoleAppProject/App01/APP1%20TESTING.JPG?raw=true"/>
 
 ## Unit Testing: (24 Marks)
-<p float="left">
+<img src ="https://github.com/EvanCastro/ConsoleApp15/blob/master/ConsoleAppProject/App01/APP01%20Unit%20test.jpg"/>
 
 </p>
 
