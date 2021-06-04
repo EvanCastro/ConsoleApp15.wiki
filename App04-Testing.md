@@ -28,13 +28,50 @@ The user can:-
 <img src ="https://github.com/EvanCastro/ConsoleApp15/blob/master/ConsoleAppProject/App04/Social%20Network%20class%20diagram.JPG"/>
 ## Testing (18 marks)
 *Just add Screen Shots that cover all of the  Tests listed under Testing (9 tests) use as few screen shots as possible*
-<img src ="https://github.com/EvanCastro/ConsoleApp15/blob/master/ConsoleAppProject/App04/Postmessage.JPG?raw=true"/>
+
+# Post Message testing
+![Post Message](https://github.com/EvanCastro/ConsoleApp15/blob/master/ConsoleAppProject/App04/Postmessage.JPG)
+
+
+### Post Image testing
+![PostImage](https://github.com/EvanCastro/ConsoleApp15/blob/master/ConsoleAppProject/App04/PostImage.JPG)
+
+### Display all testing
+![Display all testing](https://github.com/EvanCastro/ConsoleApp15/blob/master/ConsoleAppProject/App04/DisplayAllPost.JPG?raw=true)
+
+### Comment testing
+![Adding Comment](https://github.com/EvanCastro/ConsoleApp15/blob/master/ConsoleAppProject/App04/addingcomment.jpg)
+![](https://github.com/EvanCastro/ConsoleApp15/blob/master/ConsoleAppProject/App04/Addingcomment2.JPG)
+
+### Search By author
+![Search by Author](https://github.com/EvanCastro/ConsoleApp15/blob/master/ConsoleAppProject/App04/SearchbyAuthor.JPG)
+
+### Remove Post
+![Remove Post](https://github.com/EvanCastro/ConsoleApp15/blob/master/ConsoleAppProject/App04/RemovePost.JPG)
+
+### Like post
+![Like post](https://github.com/EvanCastro/ConsoleApp15/blob/master/ConsoleAppProject/App04/Likepost.JPG)
+![](https://github.com/EvanCastro/ConsoleApp15/blob/master/ConsoleAppProject/App04/Likepost.JPG)
+
+### Unlike post
+![Unlike post](https://github.com/EvanCastro/ConsoleApp15/blob/master/ConsoleAppProject/App04/Unlikepost.jpg)
+![Unlike post](https://github.com/EvanCastro/ConsoleApp15/blob/master/ConsoleAppProject/App04/Unlikepost2.jpg)
+
+
+
+
+
+
+
+
 ### Black Box Testing
-*NONE*
+### Validation
+![Error message](https://github.com/EvanCastro/ConsoleApp15/blob/master/ConsoleAppProject/App04/Black%20box%20testing%201.JPG)
+![Error message 2](https://github.com/EvanCastro/ConsoleApp15/blob/master/ConsoleAppProject/App04/Black%20box%20testing%202.JPG)
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Limitation: Comments doesn't have an option to comment or like
+2. Limitation: When a post is removed, posts number decreases by 1
+3. Limitation: Post cannot be altered once posted
+4. Improvement: Could include a log in feature
+5. Improvement: Web page could be included
