@@ -25,7 +25,7 @@ The user can:-
 ### UML: Use Case Diagram (16 marks)
 <img src = "https://github.com/EvanCastro/ConsoleApp15/blob/master/ConsoleAppProject/App04/Social%20Network%20Case%20Diagram.JPG"/>
 ### UML: Class Diagram (14 marks)
-<img src ="https://github.com/EvanCastro/ConsoleApp15/blob/master/ConsoleAppProject/App04/Social%20Network%20class%20diagram.JPG/>
+<img src ="https://github.com/EvanCastro/ConsoleApp15/blob/master/ConsoleAppProject/App04/Social%20Network%20class%20diagram.JPG"/>
 ## Testing (18 marks)
 *Just add Screen Shots that cover all of the  Tests listed under Testing (9 tests) use as few screen shots as possible*
 ### Black Box Testing
