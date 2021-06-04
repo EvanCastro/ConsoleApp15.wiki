@@ -29,7 +29,7 @@ The user can:-
 ## Testing (18 marks)
 *Just add Screen Shots that cover all of the  Tests listed under Testing (9 tests) use as few screen shots as possible*
 
-# Post Message testing
+### Post Message testing
 ![Post Message](https://github.com/EvanCastro/ConsoleApp15/blob/master/ConsoleAppProject/App04/Postmessage.JPG)
 
 
