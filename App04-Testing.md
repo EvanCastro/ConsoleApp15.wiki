@@ -28,6 +28,7 @@ The user can:-
 <img src ="https://github.com/EvanCastro/ConsoleApp15/blob/master/ConsoleAppProject/App04/Social%20Network%20class%20diagram.JPG"/>
 ## Testing (18 marks)
 *Just add Screen Shots that cover all of the  Tests listed under Testing (9 tests) use as few screen shots as possible*
+<img src ="https://github.com/EvanCastro/ConsoleApp15/blob/master/ConsoleAppProject/App04/Postmessage.JPG?raw=true"/>
 ### Black Box Testing
 *NONE*
 ## Evaluation (20 Marks)
