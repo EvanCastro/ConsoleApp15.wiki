@@ -50,8 +50,8 @@ As this is a simpler game than App05, students can get 80% by implementing the m
 *An live demonstration or video example of loosing the game*
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Improvement: Create a window form to engage user visually
+2. Improvement: Create a 2 player RSP game
+3. Limitation: Can only play with CPU
+4. Limitation: cannot engage in a simultaneous match
+5. Limitation: Does not have a restart button
