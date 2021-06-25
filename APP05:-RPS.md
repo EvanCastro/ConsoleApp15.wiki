@@ -37,9 +37,13 @@ As this is a simpler game than App05, students can get 80% by implementing the m
 ## Use Case Descriptions (20 Marks)
 *This must be created before coding starts and you tutor should mark it before you start coding in week 11*
 ## Game Class Diagram (20 marks)
+![](https://github.com/EvanCastro/ConsoleApp15/blob/master/ConsoleAppProject/App05/Class%20diagramApp05.JPG?raw=true)
 *This must be reverse engineered after coding is completed*
 ## Game Testing
 ### Screen Shots (20 Marks)
+![](https://github.com/EvanCastro/ConsoleApp15/blob/master/ConsoleAppProject/App05/TestingAPP05.JPG?raw=true)
+![](https://github.com/EvanCastro/ConsoleApp15/blob/master/ConsoleAppProject/App05/Testing%202%20app05.JPG?raw=true)
+![](https://github.com/EvanCastro/ConsoleApp15/blob/master/ConsoleAppProject/App05/Testing%203%20lose%20against%20CPU.JPG?raw=true)
 *At least 4 screen shots Game start, middle and ending (win and lose)*
 ### Game Walkthrough (20 Marks awarded in Testing)
 *A live demonstration or video of winning the game*
